@@ -25,13 +25,6 @@ Exam objectives can change. Always verify against the [official AZ-900 study gui
 
 
 
-## Documentation standard
-
-For each topic, document: definition, why it matters, how it works, Azure example, DevOps perspective, exam focus, and official references.
-
-## Safety and cost
-
-Use a learning subscription or approved sandbox. Check pricing before creating resources, remove test resources when finished, and never commit credentials, access tokens, connection strings, private keys, or personal information.
 
 ## Official links
 
