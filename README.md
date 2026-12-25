@@ -33,4 +33,4 @@ Exam objectives can change. Always verify against the [official AZ-900 study gui
 - [Azure Fundamentals learning paths](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/)
 - [Azure documentation](https://learn.microsoft.com/azure/)
 
-This is a personal learning repository, not official Microsoft training material.
+
