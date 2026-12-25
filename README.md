@@ -23,23 +23,7 @@ Exam objectives can change. Always verify against the [official AZ-900 study gui
 - [05 — Practice questions](./05-practice-questions/)
 - [06 — Learning resources](./06-resources/)
 
-## Study workflow
 
-1. Read the relevant Microsoft Learn material.
-2. Explain the concept in your own words.
-3. Add an Azure example and a DevOps connection.
-4. Complete a lab where practical.
-5. Answer review questions and explain your reasoning.
-6. Recheck the official skills outline before the exam.
-
-## Progress
-
-- [ ] Cloud concepts
-- [ ] Azure architecture and services
-- [ ] Azure management and governance
-- [ ] Hands-on exercises
-- [ ] Practice questions and weak-area review
-- [ ] Final review against the official skills outline
 
 ## Documentation standard
 
